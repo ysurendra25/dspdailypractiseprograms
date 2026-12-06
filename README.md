@@ -47,3 +47,19 @@ dspdailypractiseprograms/
 - Email: ysm69242@gmail.com
 - LinkedIn: [y-surendra-6827542bb](https://linkedin.com/in/y-surendra-6827542bb)
 - GitHub: [ysurendra25](https://github.com/ysurendra25)
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/ysurendra25/dspdailypractiseprograms/tree/master/0128-longest-consecutive-sequence) |
+## Hash Table
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/ysurendra25/dspdailypractiseprograms/tree/master/0128-longest-consecutive-sequence) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/ysurendra25/dspdailypractiseprograms/tree/master/0128-longest-consecutive-sequence) |
+<!---LeetCode Topics End-->
