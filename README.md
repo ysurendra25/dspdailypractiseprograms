@@ -53,6 +53,7 @@ dspdailypractiseprograms/
 ## Array
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/ysurendra25/dspdailypractiseprograms/tree/master/0056-merge-intervals) |
 | [0128-longest-consecutive-sequence](https://github.com/ysurendra25/dspdailypractiseprograms/tree/master/0128-longest-consecutive-sequence) |
 | [0238-product-of-array-except-self](https://github.com/ysurendra25/dspdailypractiseprograms/tree/master/0238-product-of-array-except-self) |
 ## Hash Table
@@ -67,4 +68,12 @@ dspdailypractiseprograms/
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/ysurendra25/dspdailypractiseprograms/tree/master/0238-product-of-array-except-self) |
+## Sorting
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/ysurendra25/dspdailypractiseprograms/tree/master/0056-merge-intervals) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/ysurendra25/dspdailypractiseprograms/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
