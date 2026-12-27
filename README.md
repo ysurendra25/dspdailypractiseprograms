@@ -81,4 +81,12 @@ dspdailypractiseprograms/
 |  |
 | ------- |
 | [0198-house-robber](https://github.com/ysurendra25/dspdailypractiseprograms/tree/master/0198-house-robber) |
+## Linked List
+|  |
+| ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/ysurendra25/dspdailypractiseprograms/tree/master/0025-reverse-nodes-in-k-group) |
+## Recursion
+|  |
+| ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/ysurendra25/dspdailypractiseprograms/tree/master/0025-reverse-nodes-in-k-group) |
 <!---LeetCode Topics End-->
