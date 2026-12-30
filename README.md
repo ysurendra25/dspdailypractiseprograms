@@ -53,6 +53,7 @@ dspdailypractiseprograms/
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/ysurendra25/dspdailypractiseprograms/tree/master/0001-two-sum) |
 | [0056-merge-intervals](https://github.com/ysurendra25/dspdailypractiseprograms/tree/master/0056-merge-intervals) |
 | [0128-longest-consecutive-sequence](https://github.com/ysurendra25/dspdailypractiseprograms/tree/master/0128-longest-consecutive-sequence) |
 | [0198-house-robber](https://github.com/ysurendra25/dspdailypractiseprograms/tree/master/0198-house-robber) |
@@ -60,6 +61,7 @@ dspdailypractiseprograms/
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/ysurendra25/dspdailypractiseprograms/tree/master/0001-two-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/ysurendra25/dspdailypractiseprograms/tree/master/0128-longest-consecutive-sequence) |
 ## Union-Find
 |  |
